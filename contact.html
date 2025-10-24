@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Contact - John Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  </head>
+  <body>
+    <header>
+      <h1>Contact Me</h1>
+      <p>Have a question or project in mind? Send me a message.</p>
+    </header>
+    <main>
+      <form action="#" method="post">
+        <label for="name">Name</label><br>
+        <input id="name" name="name" type="text" required><br><br>
+
+        <label for="email">Email</label><br>
+        <input id="email" name="email" type="email" required><br><br>
+
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+        <button type="submit">Send</button>
+      </form>
+    </main>
+    <footer>
+      <small>&copy; <span id="year"></span> kongkiad </small>
+      <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+      </script>
+    </footer>
+  </body>
+</html>
